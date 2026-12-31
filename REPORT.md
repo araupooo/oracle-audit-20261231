@@ -1,4 +1,4 @@
-# MANIFEST_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/server-info-methods/manifest
+# ORACLE_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/transactions/types/oracleset
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: public_key, master_key, sequence, domain, revoked_flag, signature_field
+Cases: oracle_set, oracle_delete, price_data, provider, asset_class, last_update
